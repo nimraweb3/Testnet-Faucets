@@ -8,7 +8,6 @@ Most faucet lists are just a wall of links. Half of them point to dead testnets 
 - Dead or deprecated testnets are marked clearly instead of silently included
 - Networks with a known shutdown date, or that recently rebranded, are flagged so you don't build against something that's disappearing
 
-Last verified: August 2026. Faucet drip amounts and requirements change often. If you find something outdated, open a PR (see [Contributing](#contributing)).
 
 ## What is a Testnet Faucet?
 
