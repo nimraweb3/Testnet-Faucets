@@ -26,13 +26,13 @@ If you just landed here and need tokens right now, start with the table below. I
 | Base Sepolia ETH | [thirdweb Base Sepolia Faucet](https://thirdweb.com/base-sepolia) | No login, no balance check. Up to 0.01 ETH per day. |
 | Polygon Amoy POL | [Official Polygon Faucet](https://faucet.polygon.technology/) | No login. From Polygon Labs directly. |
 | Arbitrum Sepolia ETH | [L2Faucet](https://l2faucet.com/) | Device attestation instead of mainnet balance or socials. |
-| Optimism Sepolia ETH | [Alchemy Optimism Sepolia Faucet](https://www.alchemy.com/faucets/optimism-sepolia) | One of the few genuinely frictionless L2 faucets. No requirements. |
+| Optimism Sepolia ETH | [L2Faucet](https://l2faucet.com/) | Device attestation instead of mainnet balance or socials. No mainnet ETH needed. |
 | BNB Testnet tBNB | [Official BNB Chain Faucet](https://www.bnbchain.org/en/testnet-faucet) | Captcha only. Also drips test BEP-20 tokens. |
 | Solana Devnet SOL | [Official Solana Faucet](https://faucet.solana.com/) | Optional GitHub login for a higher limit. |
 | Starknet Sepolia STRK | [Starknet Foundation Faucet](https://faucet.starknet.io/) | 100 STRK every 24h, no login. 1000 STRK with GitHub auth. |
 | Sui Testnet SUI | [Official Sui Faucet](https://faucet.sui.io/) | Pick Testnet from the dropdown, paste address. Also works via Discord bot and CLI. |
 | Aptos Devnet APT | [Aptos CLI or Petra Wallet](https://aptos.guide/build/apis/faucet-api) | Devnet has programmatic minting. Testnet requires the mint page with Google login. |
-| Any of the above, in one tab | [Alchemy Faucets](https://www.alchemy.com/faucets) or [Chainlink Faucets](https://faucets.chain.link/) | Single dashboard for many chains. See [Multi-chain Faucets](#multi-chain-faucets-one-stop-shops). |
+| Any of the above, in one tab | [Chainlink Faucets](https://faucets.chain.link/) (wallet connect) or [thirdweb Faucets](https://thirdweb.com/faucets) (no login on most EVM) | Single dashboard for many chains. Alchemy Faucets also available but needs 0.001 mainnet ETH on EVM chains. See [Multi-chain Faucets](#multi-chain-faucets-one-stop-shops). |
 
 ## Legend
 
@@ -111,14 +111,14 @@ Not all faucets are the same. Here is how to choose, in order of preference:
 
 | Faucet | Token | Drip | Requirements | Notes |
 |---|---|---|---|---|
-| [Alchemy Sepolia Faucet](https://www.alchemy.com/faucets/ethereum-sepolia) | ETH | 0.1 ETH / 72h | 🔑 free Alchemy account | No mainnet balance needed. Most reliable of the big providers. |
-| [Google Cloud Web3 Faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia) | ETH | varies | 🔑 Google account | No mainnet ETH required. |
-| [QuickNode Sepolia Faucet](https://faucet.quicknode.com/ethereum/sepolia) | ETH | 0.05 ETH / 12h | 💰 0.001 mainnet ETH | Multi-chain - same login works for other testnets below. |
-| [Chainlink Faucet](https://faucets.chain.link/sepolia) | ETH + LINK | 0.1 ETH | 🔑 wallet connect (MetaMask/WalletConnect/Coinbase) | Also drips testnet LINK. |
-| [Infura Faucet](https://www.infura.io/faucet) | ETH | 0.05 ETH / 24h | 💰 mainnet transaction history | Checks that your address has actually transacted on mainnet before, not just holds a balance. |
-| [PoW Faucet (pk910.de)](https://sepolia-faucet.pk910.de/) | ETH | variable | 🤖 browser proof-of-work challenge | No account, no mainnet balance. You pay with CPU time instead. Open source, self-hostable. |
-| [GetBlock Faucet](https://getblock.io/faucet/eth-sepolia/) | ETH | 0.1 ETH / 24h | 🔑 free GetBlock account |  |
-| [Chainstack Faucet](https://faucet.chainstack.com/sepolia-testnet-faucet) | ETH | up to 0.5 ETH / 24h | 🔑 Chainstack API key + 💰 0.002 mainnet ETH | Tops your balance up to 0.5 ETH rather than a flat drip. |
+| [Alchemy Sepolia Faucet](https://www.alchemy.com/faucets/ethereum-sepolia) | ETH | 0.1 ETH / 72h | � 0.001 minimum mainnet ETH balance + mainnet transaction activity | No Alchemy account required, but the same 0.001 ETH + mainnet-activity gate applies to all Alchemy EVM faucets. Also checks existing testnet balance is not too high. |
+| [Google Cloud Web3 Faucet](https://cloud.google.com/application/web3/faucet/ethereum/sepolia) | ETH | 0.05 ETH / 24h | 🔑 Google account | No mainnet balance required for standard claims. Automated abuse checks occasionally trigger a balance gate. |
+| [QuickNode Sepolia Faucet](https://faucet.quicknode.com/ethereum/sepolia) | ETH | 0.05 ETH / 12h | 💰 0.001 mainnet ETH | Connected address must hold 0.001 ETH on Ethereum mainnet. Optional tweet doubles the drip. |
+| [Chainlink Faucet](https://faucets.chain.link/sepolia) | ETH + LINK | 0.5 ETH (+ 25 LINK) | 🔑 wallet connect (MetaMask/WalletConnect/Coinbase) | Also drips testnet LINK. Some regions/periods may require a small mainnet LINK balance as a sybil check. |
+| [Infura Faucet / MetaMask Developer Faucet](https://www.infura.io/faucet) | ETH | 0.05 ETH / 24h | 🔑 Infura/ConsenSys/MetaMask Dev account + 💰 mainnet transaction history | Wallet must be linked to a MetaMask Developer Dashboard account. Also checks the address has actually transacted on mainnet before, not just holds a balance. |
+| [PoW Faucet (pk910.de)](https://sepolia-faucet.pk910.de/) | ETH | variable | 🤖 browser proof-of-work challenge | No account, no mainnet balance. You pay with CPU time instead. Fully open source, self-hostable. |
+| [GetBlock Faucet](https://getblock.io/faucet/eth-sepolia/) | ETH | 0.1 ETH / 24h | 🔑 free GetBlock account + 💰 0.005 minimum mainnet ETH balance | Stricter minimum balance gate than Alchemy or QuickNode. |
+| [Chainstack Faucet](https://faucet.chainstack.com/sepolia-testnet-faucet) | ETH | up to 0.5 ETH / 24h | 🔑 Chainstack API key + 💰 0.002 mainnet ETH + mainnet transaction history | Tops your balance up to 0.5 ETH rather than a flat drip. Verifies the address is not freshly created. |
 
 ### Hoodi (chain ID `560048`) - validator/staking testnet, not for dApp testing
 
@@ -137,27 +137,31 @@ L2 testnets run on their own balance. Sepolia ETH does **not** carry over to Bas
 
 | Faucet | Token | Drip | Requirements | Notes |
 |---|---|---|---|---|
-| [Alchemy Base Sepolia Faucet](https://www.alchemy.com/faucets/base-sepolia) | ETH | up to 0.5 ETH / day | 💰 0.001 mainnet ETH |  |
-| [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) | ETH | varies | 🔑 CDP account | Official Base team faucet. |
-| [thirdweb Base Sepolia Faucet](https://thirdweb.com/base-sepolia) | ETH | up to 0.01 ETH / day | 🟢 none |  |
-| [L2Faucet](https://l2faucet.com/) | ETH | varies | 🤖 WebAuthn device attestation | Proves you're a real device instead of checking balance or socials. |
+| [Alchemy Base Sepolia Faucet](https://www.alchemy.com/faucets/base-sepolia) | ETH | 0.1 ETH / 24h | 💰 0.001 minimum Ethereum mainnet ETH balance + mainnet activity | Same EVM-wide 0.001 ETH gate as all Alchemy faucets. No separate Alchemy account sign-in required. |
+| [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) | ETH (+ USDC, EURC, cbBTC) | up to 0.1 ETH / 24h | 🔑 CDP (Coinbase) account | Official Base team faucet. No mainnet balance check. Also drips test USDC, EURC, and cbBTC. |
+| [thirdweb Base Sepolia Faucet](https://thirdweb.com/base-sepolia) | ETH | up to 0.01 ETH / day | � wallet connect (EOA or social login via thirdweb) | Connect a wallet to claim. No mainnet balance check. |
+| [L2Faucet](https://l2faucet.com/) | ETH | varies | 🤖 WebAuthn device attestation | Proves you're on a real device instead of checking wallet balance or socials. No mainnet ETH needed. |
+| [Bware Labs Base Faucet](https://bwarelabs.com/faucets) | ETH | small drip / 24h | 🟢 no registration | No mainnet balance required. One claim per 24 hours. |
+| [Ethereum Ecosystem Base Sepolia Faucet](https://www.ethereum-ecosystem.com/faucets/base-sepolia) | ETH | up to 0.5 ETH / 24h | 🟢 none | No login required. Each wallet can claim once every 24 hours. |
 
 ## Arbitrum
 
-| Faucet | Token | Requirements | Notes |
-|---|---|---|---|
-| [Alchemy Arbitrum Sepolia Faucet](https://www.alchemy.com/faucets/arbitrum-sepolia) | ETH | 🔑 free Alchemy account |  |
-| [QuickNode Arbitrum Faucet](https://faucet.quicknode.com/) | ETH | 💰 0.001 mainnet ETH |  |
-| [Chainlink Faucet](https://faucets.chain.link/arbitrum-sepolia) | ETH | 🔑 wallet connect |  |
-| [L2Faucet](https://l2faucet.com/) | ETH | 🤖 WebAuthn device attestation |  |
+| Faucet | Token | Drip | Requirements | Notes |
+|---|---|---|---|---|
+| [Alchemy Arbitrum Sepolia Faucet](https://www.alchemy.com/faucets/arbitrum-sepolia) | ETH | 0.1 ETH / 24h | � 0.001 minimum Ethereum mainnet ETH (or Arbitrum One ETH) + mainnet activity | No Alchemy account required. Same 0.001 ETH + activity sybil gate as all Alchemy EVM faucets. |
+| [QuickNode Arbitrum Faucet](https://faucet.quicknode.com/arbitrum/sepolia) | ETH | 0.1 ETH / 12h | 💰 0.001 Arbitrum One mainnet ETH (or 0.001 Ethereum mainnet ETH) | Connected address must hold 0.001 ETH on a related mainnet. |
+| [Chainlink Faucet](https://faucets.chain.link/arbitrum-sepolia) | ETH + LINK | 0.5 ETH (+ 25 LINK) | 🔑 wallet connect | Also drips testnet LINK. |
+| [L2Faucet](https://l2faucet.com/) | ETH | varies | 🤖 WebAuthn device attestation | Device attestation only. No mainnet balance, no socials, no login. |
+| [GetBlock Arbitrum Sepolia Faucet](https://getblock.io/faucet/arb-sepolia/) | ETH | 0.1 ETH / 24h | 🔑 free GetBlock account + 💰 0.005 Arbitrum One ETH balance | Stricter minimum balance than other providers. |
 
 ## Optimism
 
-| Faucet | Token | Requirements | Notes |
-|---|---|---|---|
-| [Alchemy Optimism Sepolia Faucet](https://www.alchemy.com/faucets/optimism-sepolia) | ETH | 🟢 none | One of the few genuinely frictionless L2 faucets. |
-| [Superchain Faucet](https://console.optimism.io/faucet) | ETH | 🔑 account + 💰 mainnet balance check | Official OP Foundation faucet. Also covers other OP Stack chains (Unichain, Mode, etc). |
-| [Chainlink Faucet](https://faucets.chain.link/optimism-sepolia) | ETH | 🔑 wallet connect |  |
+| Faucet | Token | Drip | Requirements | Notes |
+|---|---|---|---|---|
+| [Alchemy Optimism Sepolia Faucet](https://www.alchemy.com/faucets/optimism-sepolia) | ETH | 0.1 ETH / 24h | 💰 0.001 minimum Ethereum mainnet ETH + mainnet transaction activity | Same 0.001 ETH gate as all Alchemy EVM faucets. No separate Alchemy sign-in. |
+| [Superchain Faucet](https://console.optimism.io/faucet) | ETH | varies | 🔑 account + 💰 mainnet balance check | Official OP Foundation faucet. Also covers other OP Stack chains (Unichain, Mode, etc). |
+| [Chainlink Faucet](https://faucets.chain.link/optimism-sepolia) | ETH + LINK | 0.5 ETH (+ 25 LINK) | 🔑 wallet connect | Also drips testnet LINK. |
+| [L2Faucet](https://l2faucet.com/) | ETH | varies | 🤖 WebAuthn device attestation | No mainnet balance, no socials, no login. Device attestation replaces sybil checks. |
 
 ## Polygon
 
@@ -165,20 +169,21 @@ Polygon retired Mumbai in 2024. **Amoy is the only supported PoS testnet now.** 
 
 | Faucet | Token | Drip | Requirements | Notes |
 |---|---|---|---|---|
-| [Alchemy Polygon Amoy Faucet](https://www.alchemy.com/faucets/polygon-amoy) | POL | 0.5 POL/day (0.2 without login) | 🔑 optional Alchemy account for the higher tier |  |
-| [Chainlink Amoy Faucet](https://faucets.chain.link/polygon-amoy) | POL | varies | 🔑 wallet connect | Also drips testnet LINK. |
-| [QuickNode Polygon Faucet](https://faucet.quicknode.com/polygon/amoy) | POL | varies | 💰 mainnet balance |  |
-| [Official Polygon Faucet](https://faucet.polygon.technology/) | POL | varies | 🟢 none | Polygon Labs' own faucet. No login required. |
+| [Alchemy Polygon Amoy Faucet](https://www.alchemy.com/faucets/polygon-amoy) | POL | 0.5 POL/day (0.2 POL without login) | � 0.001 minimum Ethereum mainnet ETH balance + mainnet activity | Alchemy's EVM-wide 0.001 ETH gate still applies. Optional Alchemy account login unlocks the higher 0.5 POL/day tier. |
+| [Chainlink Amoy Faucet](https://faucets.chain.link/polygon-amoy) | POL + LINK | varies | 🔑 wallet connect | Also drips testnet LINK. |
+| [QuickNode Polygon Faucet](https://faucet.quicknode.com/polygon/amoy) | POL | 0.05 POL / 12h | 💰 0.001 mainnet ETH (or equivalent mainnet POL) | Same 0.001 mainnet balance gate as QuickNode's other EVM faucets. |
+| [Official Polygon Faucet](https://faucet.polygon.technology/) | POL | varies | 🟢 none | Polygon Labs' own faucet. Paste address, no login or mainnet balance required. |
 
 ## zkSync, Linea, Scroll
 
-| Faucet | Chain | Token | Requirements | Notes |
-|---|---|---|---|---|
-| [Chainstack zkSync Faucet](https://chainstack.com/faucets/) | zkSync Sepolia | ETH | 🔑 Chainstack API key |  |
-| [Linea Sepolia via Chainlink](https://faucets.chain.link/linea-sepolia) | Linea Sepolia | ETH | 🔑 wallet connect |  |
-| [GetBlock Scroll Faucet](https://getblock.io/faucet/) | Scroll Sepolia | ETH | 🔑 free account |  |
-| [Alchemy Faucets](https://www.alchemy.com/faucets) | Scroll, zkSync | ETH | 🔑 free Alchemy account | Listed under the Alchemy multi-chain hub. |
-| [thirdweb Faucets](https://thirdweb.com/faucets) | Scroll, zkSync, Linea | ETH | 🟢 none on most chains | Small daily drips. See multi-chain section. |
+| Faucet | Chain | Token | Drip | Requirements | Notes |
+|---|---|---|---|---|---|
+| [Chainstack zkSync Faucet](https://chainstack.com/faucets/) | zkSync Sepolia | ETH | varies | 🔑 Chainstack API key + 💰 mainnet balance check |  |
+| [Linea Sepolia via Chainlink](https://faucets.chain.link/linea-sepolia) | Linea Sepolia | ETH + LINK | 0.5 ETH (+ 25 LINK) | 🔑 wallet connect | Also drips testnet LINK. |
+| [GetBlock Scroll Faucet](https://getblock.io/faucet/) | Scroll Sepolia | ETH | 0.1 ETH / 24h | 🔑 free GetBlock account + 💰 0.005 mainnet ETH | Same stricter 0.005 ETH gate as GetBlock's other faucets. |
+| [Alchemy Faucets](https://www.alchemy.com/faucets) | Scroll, zkSync | ETH | 0.1 ETH / 24h | � 0.001 minimum Ethereum mainnet ETH + mainnet activity | Listed under the Alchemy multi-chain hub. Same EVM-wide sybil gate. |
+| [MetaMask Developer Faucet](https://docs.metamask.io/developer-tools/faucet/linea) | Linea Sepolia | ETH | varies | 🔑 MetaMask Developer account | Infura/ConsenSys backed. Requires MetaMask Dev Dashboard login. |
+| [thirdweb Faucets](https://thirdweb.com/faucets) | Scroll, zkSync, Linea | ETH | ~0.01 ETH / day | � wallet connect | Small daily drips. No mainnet balance check. See multi-chain section. |
 
 ## BNB Smart Chain
 
@@ -202,8 +207,8 @@ Chain ID `97` (BSC Testnet). tBNB has no monetary value.
 |---|---|---|---|---|
 | [Official Avalanche Faucet (Core)](https://core.app/tools/testnet-faucet/) | AVAX | up to 2 AVAX | 💰 any mainnet AVAX balance, **or** 🔑 a Guild.xyz-issued coupon if you have none | Largest single drip, but the "Request" button is reported to sit disabled for wallets that fail the mainnet-balance check. |
 | [Chainlink Fuji Faucet](https://faucets.chain.link/fuji) | AVAX + LINK | varies | 🔑 wallet connect | Also drips testnet LINK. |
-| [QuickNode Avalanche Faucet](https://faucet.quicknode.com/avalanche/fuji) | AVAX | varies / 12h | 🐦 optional tweet doubles the drip |  |
-| [thirdweb Fuji Faucet](https://thirdweb.com/avalanche-fuji) | AVAX | 0.01 AVAX/day | 🟢 none | Smaller drip, no signup or mainnet balance required. |
+| [QuickNode Avalanche Faucet](https://faucet.quicknode.com/avalanche/fuji) | AVAX | varies / 12h | 💰 0.001 mainnet ETH (or any AVAX on Avalanche C-Chain mainnet) + 🐦 optional tweet doubles the drip | Same 0.001 balance gate as other QuickNode EVM faucets. Tweet optional for bonus. |
+| [thirdweb Fuji Faucet](https://thirdweb.com/avalanche-fuji) | AVAX | 0.01 AVAX/day | � wallet connect | Smaller drip, connect wallet to claim. No mainnet balance required. |
 
 ## Fantom / Sonic
 
@@ -231,7 +236,7 @@ Solana has no mainnet faucet. Real SOL must be bought. **Devnet** is what applic
 |---|---|---|---|---|---|
 | [Official Solana Faucet](https://faucet.solana.com/) | Devnet | SOL | ~2 SOL per request | 🐙 optional GitHub sign-in for a higher limit | Base limit is roughly 2 requests / 8h. Without GitHub you'll hit it fast. |
 | [`solana airdrop` CLI](https://solana.com/developers/cookbook/development/airdrops-and-faucets) | Devnet | SOL | 1 SOL per request, rate-limited | 🟢 none, just the CLI | Best for CI. Reuse one funded keypair instead of hammering a web faucet every run. |
-| [QuickNode Solana Faucet](https://faucet.quicknode.com/solana/devnet) | Devnet | SOL | 1 SOL / 12h | 🔑 wallet connect |  |
+| [QuickNode Solana Faucet](https://faucet.quicknode.com/solana/devnet) | Devnet | SOL | 1 SOL / 12h | 💰 0.05 SOL on Solana mainnet + 🔑 wallet connect | Connected wallet must hold at least 0.05 SOL on Solana mainnet. |
 | [Chainstack Solana Faucet](https://chainstack.com/solana-faucet/) | Devnet | SOL | top-up model | 🔑 Chainstack API key | Won't over-fill a wallet near the cap. |
 
 ## Starknet
@@ -373,11 +378,12 @@ Useful if you're jumping between several testnets and don't want a dozen tabs op
 
 | Faucet | Chains covered | Requirements | Notes |
 |---|---|---|---|
-| [Alchemy Faucets](https://www.alchemy.com/faucets) | Sepolia, Hoodi, Base, Arbitrum, Optimism, Polygon Amoy, Starknet, Monad, Scroll, zkSync, and more | 🔑 free account (some networks work without) | Best single source if you already use Alchemy RPCs. |
-| [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) | 15+ EVM chains + Solana | 💰 mainnet balance on most chains | One drip per network every 12h. |
-| [Chainlink Faucets](https://faucets.chain.link/) | 30+ EVM testnets | 🔑 wallet connect | Also drips testnet LINK on supported chains. |
-| [Chainstack Faucets](https://chainstack.com/faucets/) | Sepolia, Hoodi, Base, Solana, BNB, zkSync, Monad, Polygon Amoy, Starknet, and more | 🔑 Chainstack API key | Supports an API for automated top-ups. |
-| [thirdweb Faucets](https://thirdweb.com/faucets) | 100+ EVM chains including most of the smaller networks above (Fuse, Aurora, Energy Web, Fantom/Sonic, Scroll, zkSync, Linea) | 🟢 none on most chains | The most complete no-login coverage for long-tail EVM testnets. Drips are small (~0.01 native token/day). |
+| [Alchemy Faucets](https://www.alchemy.com/faucets) | Sepolia, Hoodi, Base, Arbitrum, Optimism, Polygon Amoy, Starknet, Monad, Scroll, zkSync, and more | � 0.001 Ethereum mainnet ETH + mainnet activity gate on all EVM networks; Starknet has its own rules | No Alchemy sign-in required for most EVM networks, but the 0.001 ETH + activity sybil check is universal across Alchemy EVM faucets. |
+| [QuickNode Multi-Chain Faucet](https://faucet.quicknode.com/) | 80+ networks incl. 15+ EVM chains, Solana, Base, BNB, Polygon, Ink, Berachain | 💰 0.001 mainnet ETH (EVM) or 0.05 SOL (Solana) on the corresponding mainnet | One drip per network every 12h. Optional promotional tweet doubles the drip on supported chains. |
+| [Chainlink Faucets](https://faucets.chain.link/) | 30+ EVM testnets (Sepolia, Base, Arbitrum, OP, BNB, Fuji, Amoy, Linea, Fantom, Scroll, zkSync, and more) | 🔑 wallet connect (supported wallets only) | Drips 0.5 native ETH-equivalent + 25 testnet LINK on most supported EVM chains. Occasional mainnet LINK sybil check. |
+| [Coinbase Developer Platform Faucet](https://portal.cdp.coinbase.com/products/faucet) | Base Sepolia, Ethereum Sepolia, Solana Devnet | 🔑 Coinbase/CDP account (no mainnet balance check) | Official faucets from Coinbase. Drips USDC, EURC, and cbBTC on Base Sepolia in addition to ETH. |
+| [Chainstack Faucets](https://chainstack.com/faucets/) | Sepolia, Hoodi, Base, Solana, BNB, zkSync, Monad, Polygon Amoy, Starknet, and more | 🔑 Chainstack API key + 💰 mainnet balance + tx history checks on most chains | Supports an API for automated CI top-ups, and tops balances up to a cap rather than flat drips. |
+| [thirdweb Faucets](https://thirdweb.com/faucets) | 500+ EVM chains including long-tail networks (Fuse, Aurora, Energy Web, Fantom/Sonic, Scroll, zkSync, Linea, Sonic Blaze, and many more) | � wallet connect or social login via thirdweb (no mainnet balance check on most chains) | Widest coverage of any EVM faucet hub. Drips are small (~0.01 native token/day per chain). No mainnet balance required. |
 | [Triangle Faucet](https://faucet.triangleplatform.com/) | 40+ chains including Algorand, Cardano, Aptos, Sui, TRON, Stellar, Cosmos chains | 🟢 none | Good for non-EVM chains most multi-chain faucets skip. |
 | [L2Faucet](https://l2faucet.com/) | Base, Arbitrum, Optimism (Sepolia variants) | 🤖 WebAuthn device attestation | No socials, no mainnet balance. Proves you're a real device instead. |
 | [PoW Faucet (pk910.de)](https://sepolia-faucet.pk910.de/) | Sepolia, Hoodi, Ephemery | 🤖 proof-of-work | Fully open source, self-hostable ([repo](https://github.com/pk910/PoWFaucet)). |
@@ -396,7 +402,7 @@ Testnets get shut down or rebranded constantly, and tutorials never get updated.
 | Polygon Mumbai | Dead since 2024. Use Polygon Amoy. |
 | Holesky | Being phased out in favor of Hoodi for staking/validator testing. |
 | Arbitrum Rinkeby / Arbitrum Goerli | Dead, tied to the Ethereum testnets they inherited from. Use Arbitrum Sepolia. |
-| Fantom "FantomTestnet" (Opera legacy) | Being superseded by **Sonic Blaze Testnet** following the Fantom-to-Sonic rebrand. Opera network itself is slated to keep running only through end of 2026. |
+| Fantom "FantomTestnet" (Opera legacy) | Being superseded by **Sonic Blaze Testnet** after the Fantom-to-Sonic rebrand. Opera legacy network is slated to keep running only through end of 2026. |
 | Harmony DevNet | No longer listed as a distinct network in current Harmony docs. Testnet is the one that's actually maintained. |
 | **Sepolia** | **Live, but scheduled for retirement around September 30, 2026.** Still the default for dApp testing today. |
 | Tezos protocol test networks (Ithacanet, Jakartanet, Oxfordnet, etc.) | By design, short-lived. Each retires within months of the next protocol upgrade. Only Ghostnet (and its planned successor, Shadownet) are meant to be relied on long-term. |
