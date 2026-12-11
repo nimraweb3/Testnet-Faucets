@@ -234,9 +234,10 @@ Solana has no mainnet faucet. Real SOL must be bought. **Devnet** is what applic
 | Faucet | Network | Token | Drip | Requirements | Notes |
 |---|---|---|---|---|---|
 | [Official Solana Faucet](https://faucet.solana.com/) | Devnet | SOL | ~2 SOL per request | 🐙 optional GitHub sign-in for a higher limit | Base limit is roughly 2 requests / 8h. Without GitHub you'll hit it fast. |
-| [`solana airdrop` CLI](https://solana.com/developers/cookbook/development/airdrops-and-faucets) | Devnet | SOL | 1 SOL per request, rate-limited | 🟢 none, just the CLI | Best for CI. Reuse one funded keypair instead of hammering a web faucet every run. |
+| [`solana airdrop` CLI](https://solana.com/developers/cookbook/development/airdrops-and-faucets) | Devnet | SOL | none on the public RPC | ⚠️ closed on api.devnet.solana.com and api.testnet.solana.com | The public RPC answers every airdrop with error 410 "The RPC faucet is closed on this cluster". Still works on `solana-test-validator`. For CI, fund one keypair from a web faucet and reuse it. |
 | [QuickNode Solana Faucet](https://faucet.quicknode.com/solana/devnet) | Devnet | SOL | 1 SOL / 12h | 💰 0.05 SOL on Solana mainnet + 🔑 wallet connect | Connected wallet must hold at least 0.05 SOL on Solana mainnet. |
 | [Chainstack Solana Faucet](https://chainstack.com/solana-faucet/) | Devnet | SOL | top-up model | 🔑 Chainstack API key | Won't over-fill a wallet near the cap. |
+| [Solstack Devnet Faucet](https://solstack.xyz/tools/solana-devnet-faucet) | Devnet | SOL | 0.25 SOL per task, up to 2.5 SOL / 12h | 🐦 social tasks (follow, like, repost on X and others) + 🔑 wallet connect + ⏳ | No signup. Each task you open adds 0.25 SOL. Pays from its own wallet, so it works while the RPC faucet is closed. |
 
 ## Starknet
 
